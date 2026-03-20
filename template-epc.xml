@@ -1,0 +1,17 @@
+<?xml version="1.1" encoding="UTF-8" ?>
+<epc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../epc.xsd"
+     sn="" created="" version="" status="draft" title="">
+	<metadata>
+		<proposal efp=""/>
+	</metadata>
+	<body>
+		<introduction>
+
+		</introduction>
+		<section title="">
+			<content>
+
+			</content>
+		</section>
+	</body>
+</epc>
