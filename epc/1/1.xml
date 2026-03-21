@@ -120,6 +120,72 @@
 				</p>
 			</content>
 		</section>
+		<section title="Interactions between EFPs">
+			<content>
+				<p>
+					When changes to existing proposed EFPs are highly significant, separate EFPs that <b>Updates</b>
+					the target EFPs may be issued, without replacing the presence of the existing EFPs.
+					<b>Updating</b> EFPs may introduce additional definitions, clarifications, extensions, or amendments
+					that complement or alter the original Documents. The Updates may address specific aspects,
+					propose new features, or clarify significant ambiguities without rewriting entire proposals.
+					The target EFPs are described to be <b>Updated</b> by the <b>Updating</b> EFPs.
+				</p>
+				<p>
+					When an initiation of an EFP replaces the presence or effectiveness of another EFP, such new EFP
+					is described to supersede and <b>Obsolete</b> the past EFP. The target EFP is then <b>Obsoleted</b>.
+					In the absence of concept of withdrawing EFPs, an EFP may be issued to <b>Obsolete</b> the target EFPs.
+					<b>Obsoleting</b> EFP may not supersede the target EFP, but withdraw its position.
+				</p>
+				<p>
+					When an EFP involves a thematic relation with another EFP, such EFP may be <b>Derived</b> from
+					the other EFP. Such derivation or derivative must be in a strong topic relation with the <b>Deriving</b>
+					EFP. This is different from referencing, while in this case, the entire <b>Derived</b> EFP may be
+					related to the other EFP. However, overarching proposals are not applicable to be described to
+					<b>Derive</b> to any derivation or derivative.
+				</p>
+			</content>
+		</section>
+		<section title="Classification">
+			<content>
+				<p>
+					The Type of EFP depends on intended purposes of the proposals. If an EFP is to propose anything
+					that is new, planning or changing to anything, it should be "<b>Formal</b>"; otherwise,
+					it should be "<b>Informational</b>".
+				</p>
+				<p>
+					<b>Formal</b> EFPs may still contain non-normative information for examples, clarifications,
+					suggestions, recommendations or significant comments. Certain information may be purely for
+					demonstrative purposes without any actual implementations or executions.
+				</p>
+				<p>
+					Executive and Governance workflows are always classified to be "<b>Governance</b>".
+					Administration-related proposals may also be classified to this Category.
+				</p>
+				<p>
+					Overarching proposals for the Architecture and proposals involving relationships and interoperability
+					between different Executive or Governance Entities, or management of Projects, are classified as
+					"<b>Organization</b>.
+				</p>
+				<p>
+					Execution proposals special to a particular Project or a range of Projects with a theme,
+					are classified as "<b>Project</b>". This includes initiations and directions of Projects,
+					executions within the Project(s), and shutdowns of Projects.
+					However, this does not include changes involving adscription of Projects; for such, separate proposals
+					are recommended.
+				</p>
+				<p>
+					General standards and specifications without specific references to certain Projects should
+					be classified as "<b>Standard</b>. Adapting proposals of such should be classified depending
+					on the adapting targets and scopes, also the natures of the standards or specifications.
+				</p>
+				<p>
+					Other proposals do not belong to any aforementioned Categories should be classified as "<b>General</b>".
+					However, this Category should be carefully considered. Proposals under this Category may not function
+					or be regarded to contain any execution meanings by any means. A new Category may be proposed
+					if such case occurs while such proposals require executions or attentions.
+				</p>
+			</content>
+		</section>
 		<section title="Review and Approval">
 			<content>
 				<p>
